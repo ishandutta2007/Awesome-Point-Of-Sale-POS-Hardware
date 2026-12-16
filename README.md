@@ -1,6 +1,6 @@
 # Awesome-Point-Of-Sale-POS-Hardware
 
-# Top Policy & Compliance Automation Ecosystem
+## Top Policy & Compliance Automation Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Policy-as-Code, Continuous Compliance & Self-Hosted GRC Platforms*  

@@ -1,0 +1,267 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#161b22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6e7681;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated gradient for accent line -->
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1">
+        <animate attributeName="offset" values="0%;100%;0%" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:1">
+        <animate attributeName="offset" values="50%;150%;50%" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:1">
+        <animate attributeName="offset" values="100%;200%;100%" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    
+    <!-- Pulsing glow for icon -->
+    <radialGradient id="iconGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.6" />
+      <stop offset="70%" style="stop-color:#a371f7;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#161b22;stop-opacity:0" />
+      <animate attributeName="r" values="50%;70%;50%" dur="4s" repeatCount="indefinite" />
+    </radialGradient>
+    
+    <!-- Floating particles animation -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Grid pattern -->
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(88,166,255,0.03)" stroke-width="1"/>
+    </pattern>
+    
+    <!-- Circuit pattern -->
+    <pattern id="circuitPattern" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect x="0" y="38" width="80" height="2" fill="rgba(163,113,247,0.04)"/>
+      <rect x="38" y="0" width="2" height="80" fill="rgba(247,129,102,0.04)"/>
+      <circle cx="0" cy="0" r="2" fill="rgba(88,166,255,0.06)"/>
+      <circle cx="80" cy="80" r="2" fill="rgba(88,166,255,0.06)"/>
+    </pattern>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  <rect width="1200" height="300" fill="url(#gridPattern)"/>
+  <rect width="1200" height="300" fill="url(#circuitPattern)"/>
+  
+  <!-- Animated floating particles -->
+  <g id="particles">
+    <circle cx="100" cy="60" r="2" fill="#58a6ff" opacity="0.6">
+      <animate attributeName="cy" values="60;40;60" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.6;0.2;0.6" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="200" cy="180" r="1.5" fill="#a371f7" opacity="0.5">
+      <animate attributeName="cx" values="200;220;200" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;0.1;0.5" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="300" cy="90" r="1" fill="#f78166" opacity="0.4">
+      <animate attributeName="cy" values="90;110;90" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.4;0.1;0.4" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="900" cy="50" r="2" fill="#58a6ff" opacity="0.5">
+      <animate attributeName="cy" values="50;30;50" dur="6.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;0.2;0.5" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1000" cy="200" r="1.5" fill="#a371f7" opacity="0.4">
+      <animate attributeName="cx" values="1000;980;1000" dur="7.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.4;0.1;0.4" dur="4.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1100" cy="120" r="1" fill="#f78166" opacity="0.3">
+      <animate attributeName="cy" values="120;140;120" dur="5.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.3;0.05;0.3" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="500" cy="40" r="1.5" fill="#58a6ff" opacity="0.5">
+      <animate attributeName="cy" values="40;60;40" dur="4.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;0.2;0.5" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="650" cy="220" r="1" fill="#a371f7" opacity="0.4">
+      <animate attributeName="cx" values="650;670;650" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.4;0.1;0.4" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="750" cy="80" r="2" fill="#f78166" opacity="0.5">
+      <animate attributeName="cy" values="80;100;80" dur="5.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;0.2;0.5" dur="3s" repeatCount="indefinite" />
+    </circle>
+  </g>
+  
+  <!-- Animated flowing lines (background, subtle) -->
+  <g id="flowLines" opacity="0.15">
+    <path d="M0,100 Q300,50 600,100 T1200,100" fill="none" stroke="#58a6ff" stroke-width="2">
+      <animate attributeName="d" values="M0,100 Q300,50 600,100 T1200,100; M0,100 Q300,150 600,100 T1200,100; M0,100 Q300,50 600,100 T1200,100" dur="10s" repeatCount="indefinite" />
+    </path>
+    <path d="M0,200 Q300,250 600,200 T1200,200" fill="none" stroke="#a371f7" stroke-width="1.5">
+      <animate attributeName="d" values="M0,200 Q300,250 600,200 T1200,200; M0,200 Q300,150 600,200 T1200,200; M0,200 Q300,250 600,200 T1200,200" dur="12s" repeatCount="indefinite" />
+    </path>
+    <path d="M0,50 Q600,0 1200,50" fill="none" stroke="#f78166" stroke-width="1">
+      <animate attributeName="d" values="M0,50 Q600,0 1200,50; M0,50 Q600,100 1200,50; M0,50 Q600,0 1200,50" dur="15s" repeatCount="indefinite" />
+    </path>
+  </g>
+  
+  <!-- Pulsing decorative circles (background) -->
+  <g id="pulseCircles">
+    <circle cx="150" cy="150" r="30" fill="url(#iconGlow)" opacity="0.1">
+      <animate attributeName="r" values="30;50;30" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1050" cy="150" r="25" fill="url(#iconGlow)" opacity="0.08">
+      <animate attributeName="r" values="25;45;25" dur="6s" repeatCount="indefinite" />
+    </circle>
+  </g>
+  
+  <!-- Foreground content - Title and Subtitle (always on top) -->
+  <g id="foreground" filter="url(#glow)">
+    <!-- POS Terminal Icon -->
+    <g transform="translate(100, 75)">
+      <!-- Terminal body -->
+      <rect x="0" y="0" width="80" height="100" rx="8" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+      <!-- Screen -->
+      <rect x="10" y="15" width="60" height="50" rx="4" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+      <!-- Screen content lines -->
+      <line x1="18" y1="30" x2="58" y2="30" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+      <line x1="18" y1="42" x2="50" y2="42" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="18" y1="54" x2="45" y2="54" stroke="#6e7681" stroke-width="1" stroke-linecap="round"/>
+      <!-- Keypad -->
+      <g transform="translate(12, 75)">
+        <rect x="0" y="0" width="14" height="14" rx="2" fill="#30363d" stroke="#484f58" stroke-width="0.5"/>
+        <rect x="18" y="0" width="14" height="14" rx="2" fill="#30363d" stroke="#484f58" stroke-width="0.5"/>
+        <rect x="36" y="0" width="14" height="14" rx="2" fill="#30363d" stroke="#484f58" stroke-width="0.5"/>
+        <rect x="0" y="18" width="14" height="14" rx="2" fill="#30363d" stroke="#484f58" stroke-width="0.5"/>
+        <rect x="18" y="18" width="14" height="14" rx="2" fill="#30363d" stroke="#484f58" stroke-width="0.5"/>
+        <rect x="36" y="18" width="14" height="14" rx="2" fill="#30363d" stroke="#484f58" stroke-width="0.5"/>
+      </g>
+    </g>
+    
+    <!-- NFC/Wave animation on terminal -->
+    <g transform="translate(145, 100)">
+      <g opacity="0.7">
+        <path d="M0,20 Q10,-5 20,20" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linecap="round">
+          <animate attributeName="opacity" values="0.7;0;0.7" dur="2s" repeatCount="indefinite" begin="0s"/>
+        </path>
+        <path d="M0,25 Q12,-8 24,25" fill="none" stroke="#a371f7" stroke-width="1.5" stroke-linecap="round">
+          <animate attributeName="opacity" values="0.7;0;0.7" dur="2s" repeatCount="indefinite" begin="0.3s"/>
+        </path>
+        <path d="M0,30 Q14,-12 28,30" fill="none" stroke="#f78166" stroke-width="1" stroke-linecap="round">
+          <animate attributeName="opacity" values="0.7;0;0.7" dur="2s" repeatCount="indefinite" begin="0.6s"/>
+        </path>
+      </g>
+    </g>
+    
+    <!-- Receipt printer icon -->
+    <g transform="translate(200, 85)">
+      <rect x="0" y="0" width="50" height="65" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <rect x="5" y="5" width="40" height="40" rx="2" fill="#0d1117"/>
+      <line x1="10" y1="15" x2="40" y2="15" stroke="#58a6ff" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="10" y1="25" x2="35" y2="25" stroke="#8b949e" stroke-width="1" stroke-linecap="round"/>
+      <line x1="10" y1="35" x2="38" y2="35" stroke="#6e7681" stroke-width="0.8" stroke-linecap="round"/>
+      <!-- Paper roll -->
+      <ellipse cx="25" cy="55" rx="18" ry="8" fill="#f0f6fc" stroke="#d0d7de" stroke-width="1"/>
+      <ellipse cx="25" cy="55" rx="12" ry="5" fill="#e6edf3"/>
+      <!-- Paper coming out -->
+      <rect x="10" y="65" width="30" height="15" rx="1" fill="#f0f6fc" stroke="#d0d7de" stroke-width="1">
+        <animate attributeName="height" values="15;25;15" dur="4s" repeatCount="indefinite" />
+        <animate attributeName="y" values="65;55;65" dur="4s" repeatCount="indefinite" />
+      </rect>
+    </g>
+    
+    <!-- Barcode scanner icon -->
+    <g transform="translate(270, 90)">
+      <path d="M15,0 L25,0 L20,40 L10,40 Z" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <line x1="5" y1="15" x2="35" y2="15" stroke="#f78166" stroke-width="2" stroke-linecap="round">
+        <animate attributeName="stroke-width" values="2;4;2" dur="1.5s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite" />
+      </line>
+      <line x1="5" y1="22" x2="35" y2="22" stroke="#f78166" stroke-width="1.5" stroke-linecap="round" opacity="0.7">
+        <animate attributeName="stroke-width" values="1.5;3;1.5" dur="1.5s" repeatCount="indefinite" begin="0.2s"/>
+        <animate attributeName="opacity" values="0.7;0.2;0.7" dur="1.5s" repeatCount="indefinite" begin="0.2s"/>
+      </line>
+      <line x1="5" y1="29" x2="35" y2="29" stroke="#f78166" stroke-width="1" stroke-linecap="round" opacity="0.5">
+        <animate attributeName="stroke-width" values="1;2;1" dur="1.5s" repeatCount="indefinite" begin="0.4s"/>
+        <animate attributeName="opacity" values="0.5;0.1;0.5" dur="1.5s" repeatCount="indefinite" begin="0.4s"/>
+      </line>
+    </g>
+    
+    <!-- Main Title -->
+    <text x="380" y="115" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" fill="url(#textGradient)" letter-spacing="-1.5" text-anchor="start">
+      Awesome POS Hardware
+    </text>
+    
+    <!-- Subtitle -->
+    <text x="380" y="165" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.5" text-anchor="start">
+      Curated Terminals • Payment Readers • Receipt Printers • Open-Source POS
+    </text>
+    
+    <!-- Animated accent line under title -->
+    <rect x="380" y="175" width="400" height="3" rx="1.5" fill="url(#accentGradient)">
+      <animate attributeName="width" values="400;200;400" dur="4s" repeatCount="indefinite" />
+    </rect>
+    
+    <!-- Tag badges -->
+    <g transform="translate(380, 195)">
+      <rect x="0" y="0" width="90" height="24" rx="12" fill="rgba(88,166,255,0.15)" stroke="rgba(88,166,255,0.4)" stroke-width="1">
+        <animate attributeName="opacity" values="1;0.6;1" dur="3s" repeatCount="indefinite" />
+      </rect>
+      <text x="45" y="17" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#58a6ff" text-anchor="middle">POS Terminals</text>
+      
+      <rect x="100" y="0" width="100" height="24" rx="12" fill="rgba(163,113,247,0.15)" stroke="rgba(163,113,247,0.4)" stroke-width="1">
+        <animate attributeName="opacity" values="1;0.6;1" dur="3s" repeatCount="indefinite" begin="0.5s"/>
+      </rect>
+      <text x="150" y="17" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#a371f7" text-anchor="middle">EMV/NFC Readers</text>
+      
+      <rect x="210" y="0" width="100" height="24" rx="12" fill="rgba(247,129,102,0.15)" stroke="rgba(247,129,102,0.4)" stroke-width="1">
+        <animate attributeName="opacity" values="1;0.6;1" dur="3s" repeatCount="indefinite" begin="1s"/>
+      </rect>
+      <text x="260" y="17" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#f78166" text-anchor="middle">ESC/POS Printers</text>
+      
+      <rect x="320" y="0" width="110" height="24" rx="12" fill="rgba(63,185,80,0.15)" stroke="rgba(63,185,80,0.4)" stroke-width="1">
+        <animate attributeName="opacity" values="1;0.6;1" dur="3s" repeatCount="indefinite" begin="1.5s"/>
+      </rect>
+      <text x="375" y="17" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#3fb950" text-anchor="middle">Open Source</text>
+    </g>
+  </g>
+  
+  <!-- Right side decorative elements -->
+  <g transform="translate(900, 50)" opacity="0.3">
+    <!-- Credit card icon -->
+    <rect x="0" y="0" width="60" height="38" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect x="6" y="6" width="25" height="16" rx="2" fill="#58a6ff" opacity="0.3"/>
+    <rect x="6" y="26" width="35" height="4" rx="1" fill="#8b949e" opacity="0.5"/>
+    <line x1="40" y1="14" x2="52" y2="14" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="50" cy="28" r="4" fill="none" stroke="#a371f7" stroke-width="1.5">
+      <animate attributeName="r" values="4;8;4" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;0;1" dur="3s" repeatCount="indefinite" />
+    </circle>
+  </g>
+  
+  <!-- Version/date badge -->
+  <g transform="translate(1000, 240)">
+    <rect x="0" y="0" width="150" height="30" rx="15" fill="rgba(22,27,34,0.9)" stroke="rgba(88,166,255,0.3)" stroke-width="1"/>
+    <text x="75" y="21" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#8b949e" text-anchor="middle">
+      Updated Dec 2026
+    </text>
+  </g>
+  
+  <!-- Bottom border accent -->
+  <line x1="0" y1="298" x2="1200" y2="298" stroke="url(#accentGradient)" stroke-width="2"/>
+</svg>

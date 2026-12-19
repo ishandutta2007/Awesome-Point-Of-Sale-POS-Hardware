@@ -37,7 +37,7 @@ The global **POS hardware & terminal market** is estimated at **$100–120B** (2
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | [![Open Source Point of Sale](https://img.shields.io/github/stars/opensourcepos/opensourcepos?style=social&color=white)](https://github.com/opensourcepos/opensourcepos/stargazers) | [![Stars](https://img.shields.io/github/stars/opensourcepos/opensourcepos?style=flat-square&color=white)](https://github.com/opensourcepos/opensourcepos/stargazers) | Popular web-based POS register written in PHP/CodeIgniter supporting barcode scanners, receipt printing, and cash drawers. |
 | [![Posnic](https://img.shields.io/github/stars/Posnic/POS?style=social&color=white)](https://github.com/Posnic/POS/stargazers) | [![Stars](https://img.shields.io/github/stars/Posnic/POS?style=flat-square&color=white)](https://github.com/Posnic/POS/stargazers) | Offline-first open-source POS and billing system for Linux, Windows, and macOS with support for thermal printers, scales, and dual displays. |
@@ -56,7 +56,7 @@ The global **POS hardware & terminal market** is estimated at **$100–120B** (2
 | [![emvpt](https://img.shields.io/github/stars/emvpt/emvpt?style=social&color=white)](https://github.com/emvpt/emvpt/stargazers) | [![Stars](https://img.shields.io/github/stars/emvpt/emvpt?style=flat-square&color=white)](https://github.com/emvpt/emvpt/stargazers) | Minimum Viable Payment Terminal simulator written in Rust for testing contact and contactless EMV chip transactions. |
 | [![FloCafe](https://img.shields.io/github/stars/FloCafe/FloCafe?style=social&color=white)](https://github.com/FloCafe/FloCafe/stargazers) | [![Stars](https://img.shields.io/github/stars/FloCafe/FloCafe?style=flat-square&color=white)](https://github.com/FloCafe/FloCafe/stargazers) | Self-hosted, offline-capable restaurant and cafe POS with kitchen display systems (KDS) and thermal receipt printer support. |
 
-> **Sorting**: Descending by GitHub star count (as of Dec 2024). Star badges link directly to each repo's stargazers page. 🌟
+> **Sorting**: Descending by GitHub Stars_Count (as of Dec 2024). Stars_Badges link directly to each repo's stargazers page. 🌟
 
 ### 🛠️ Additional Strong Open-Source Options
 
